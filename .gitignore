@@ -1,0 +1,45 @@
+# TLS Certificates and Keys
+*.key
+*.crt
+*.pem
+*.csr
+*.cert
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.backup
+
+# Kubernetes secrets (if any)
+secrets/
+*.secret.yaml
+
+# Helm
+.helm/
+
+# Local environment files
+.env
+.env.local
+*.local
+
